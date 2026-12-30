@@ -1,5 +1,8 @@
 ﻿# CRC-32 Calculator for Windows Change Log 📋
 
+## 999
+ - Test note for GitHub release action.
+
 ## v1.0.2 *(current)* 🆕
 
 #### 🚀 New Features:

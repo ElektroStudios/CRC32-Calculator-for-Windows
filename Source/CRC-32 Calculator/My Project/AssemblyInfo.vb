@@ -30,8 +30,8 @@ Imports System.Runtime.InteropServices
 '      Revision
 '
 
-<Assembly: AssemblyVersion("1.0.2.0")>
-<Assembly: AssemblyFileVersion("1.0.2.0")>
+<Assembly: AssemblyVersion("999.999.999.0")>
+<Assembly: AssemblyFileVersion("999.999.999.0")>
 <Assembly: NeutralResourcesLanguage("en")>
 
 ' Exposes Friend members to the unit test project.
